@@ -1,0 +1,15 @@
+cat << 'EOF' > index.css
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333333;
+  padding: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  padding: 16px;
+  border-radius: 8px;
+}
+EOF
